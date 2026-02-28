@@ -1,0 +1,8 @@
+n = input('escreva um nome completo ')
+ns = n.split()
+print(n)
+print(n.upper())
+print(n.lower())
+print(len(n))
+print(n.find(' '))
+print('{}'.format(ns[0]))
